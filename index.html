@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новостной сайт - MOTUZOK 24</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Кнопка переключения темы -->
+  <button id="themeToggle" class="theme-btn">🌙 Тёмная тема</button>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">MOTUZOK 24</div>
+      <nav class="nav">
+        <a href="#news">Главная</a>
+        <a href="#accordion">Новости</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#footer">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основной контент -->
+  <main class="main">
+
+    <!-- Новости -->
+    <section class="news" id="news">
+      <h2>Последние новости</h2>
+      <div class="news-grid">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=200&fit=crop" alt="Новость 1">
+          <h3>Новость 1</h3>
+          <p>Учёные представили новую модель искусственного интеллекта, которая способна обучаться в десять раз быстрее предыдущих поколений.</p>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=400&h=200&fit=crop" alt="Новость 2">
+          <h3>Новость 2</h3>
+          <p>Астрономы обнаружили экзопланету, где, по мнению исследователей, возможны условия для существования жизни.</p>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&h=200&fit=crop" alt="Новость 3">
+          <h3>Новость 3</h3>
+          <p>Вчера в центре города прошёл масштабный фестиваль, на котором выступили популярные исполнители и молодые артисты.</p>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&h=200&fit=crop" alt="Новость 4">
+          <h3>Новость 4</h3>
+          <p>Власти анонсировали запуск новых электробусов, что позволит сократить выбросы и сделать транспорт экологичнее.</p>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=200&fit=crop" alt="Новость 5">
+          <h3>Новость 5</h3>
+          <p>Медики успешно протестировали инновационную технологию 3D-печати органов, что открывает новые возможности для трансплантологии.</p>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1527482797697-8795b05a13fe?w=400&h=200&fit=crop" alt="Новость 6">
+          <h3>Новость 6</h3>
+          <p>Синоптики предупредили о сильных осадках в ближайшие дни, местным жителям советуют подготовиться к непогоде.</p>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=200&fit=crop" alt="Новость 7">
+          <h3>Новость 7</h3>
+          <p>Технологическая компания представила новый смартфон с уникальными функциями и улучшенной камерой.</p>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&h=200&fit=crop" alt="Новость 8">
+          <h3>Новость 8</h3>
+          <p>В спортивном мире произошёл сенсационный переворот: молодая команда выиграла чемпионат, обойдя фаворитов.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Аккордеон -->
+    <section class="accordion-section" id="accordion">
+      <h2>Часто задаваемые вопросы</h2>
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Что такое искусственный интеллект?</span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            Искусственный интеллект (ИИ) — это область информатики, которая занимается созданием интеллектуальных систем...
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Как работают электробусы?</span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            Электробусы работают на электрических двигателях...
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Что такое экзопланета?</span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            Экзопланета — это планета за пределами Солнечной системы...
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Как работает 3D-печать органов?</span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            3D-печать органов использует биоматериалы и клетки...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Фотогалерея -->
+    <section class="gallery-section" id="gallery">
+      <h2>Фотогалерея</h2>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="nature">Природа</button>
+        <button class="filter-btn" data-filter="city">Город</button>
+        <button class="filter-btn" data-filter="tech">Технологии</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="nature">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop">
+        </div>
+
+        <div class="gallery-item" data-category="city">
+          <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=400&h=300&fit=crop">
+        </div>
+
+        <div class="gallery-item" data-category="tech">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=300&fit=crop">
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop">
+        </div>
+
+        <div class="gallery-item" data-category="city">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400&h=300&fit=crop">
+        </div>
+
+        <div class="gallery-item" data-category="tech">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=300&fit=crop">
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=300&fit=crop">
+        </div>
+
+        <div class="gallery-item" data-category="city">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=300&fit=crop">
+        </div>
+
+        <div class="gallery-item" data-category="tech">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400&h=300&fit=crop">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Модальное окно -->
+  <div id="modal" class="modal">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modal-img">
+
+    <!-- ЦИТАТА ИЗ API -->
+    <p id="modal-quote" class="modal-quote">Загрузка...</p>
+  </div>
+
+  <!-- Кнопка наверх -->
+  <button class="back-to-top" id="backToTop">↑</button>
+
+  <!-- Подвал -->
+  <footer class="footer" id="footer">
+    <p>© 2025 MOTUZOK 24. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

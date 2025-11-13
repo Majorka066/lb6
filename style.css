@@ -1,0 +1,455 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f5f5f5;
+}
+
+/* Шапка */
+.header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1.5rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.nav a:hover {
+  opacity: 0.8;
+}
+
+/* Основной контент */
+.main {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.news h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #667eea;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.news-item {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.news-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.news-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.news-item h3 {
+  padding: 1rem;
+  color: #667eea;
+}
+
+.news-item p {
+  padding: 0 1rem 1rem;
+  color: #666;
+}
+
+/* Аккордеон */
+.accordion-section {
+  margin: 3rem 0;
+}
+
+.accordion-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #667eea;
+}
+
+.accordion-item {
+  background: white;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.accordion-header {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+
+.accordion-header:hover {
+  opacity: 0.9;
+}
+
+.accordion-icon {
+  transition: transform 0.3s;
+}
+
+.accordion-item.active .accordion-icon {
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.accordion-content-inner {
+  padding: 1.5rem;
+  color: #666;
+}
+
+/* Фотогалерея */
+.gallery-section {
+  margin: 3rem 0;
+}
+
+.gallery-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #667eea;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  background: white;
+  color: #667eea;
+  border: 2px solid #667eea;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-item {
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Модальное окно */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.9);
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+  position: relative;
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 90%;
+  top: 50%;
+  transform: translateY(-50%);
+  animation: zoomIn 0.3s;
+}
+
+@keyframes zoomIn {
+  from { transform: translateY(-50%) scale(0.8); }
+  to { transform: translateY(-50%) scale(1); }
+}
+
+.close-modal {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close-modal:hover {
+  color: #667eea;
+}
+
+/* Кнопка наверх */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 999;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.back-to-top:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* Подвал */
+.footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    gap: 1rem;
+  }
+  
+  .news-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.modal-quote {
+  color: white;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 18px;
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.9;
+}
+
+/* Кнопка переключения темы */
+.theme-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 999;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+.theme-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+}
+
+.theme-btn:active {
+  transform: scale(0.97);
+}
+
+/* =========================
+      🌙 ТЁМНАЯ ТЕМА
+   ========================= */
+
+/* ГЛАВНЫЕ ЦВЕТА */
+[data-theme="dark"] body {
+  background: #0f0f15 !important;
+  color: #e4e4e4 !important;
+}
+
+/* Заголовки */
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] p,
+[data-theme="dark"] span,
+[data-theme="dark"] a {
+  color: #e4e4e4 !important;
+}
+
+/* Шапка */
+[data-theme="dark"] .header {
+  background: linear-gradient(135deg, #3c3a97 0%, #4a1f63 100%) !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.7);
+}
+
+/* Новости */
+[data-theme="dark"] .news-item {
+  background: #1b1b24 !important;
+  color: #e4e4e4 !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.55);
+}
+
+/* Аккордеон */
+[data-theme="dark"] .accordion-item {
+  background: #1b1b24 !important;
+  color: #e4e4e4 !important;
+}
+
+[data-theme="dark"] .accordion-header {
+  background: linear-gradient(135deg, #3c3a97 0%, #4a1f63 100%) !important;
+}
+
+[data-theme="dark"] .accordion-content-inner {
+  color: #e4e4e4 !important;
+}
+
+/* Галерея */
+[data-theme="dark"] .gallery-item {
+  background: #16161d !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* Кнопки фильтра */
+[data-theme="dark"] .filter-btn {
+  background: transparent !important;
+  color: #c6b5ff !important;
+  border-color: #6e59ff !important;
+}
+
+[data-theme="dark"] .filter-btn.active,
+[data-theme="dark"] .filter-btn:hover {
+  background: linear-gradient(135deg, #6e59ff 0%, #8a3ec5 100%) !important;
+  color: white !important;
+}
+
+/* Модальное окно */
+[data-theme="dark"] .modal {
+  background-color: rgba(0, 0, 0, 0.93) !important;
+}
+
+[data-theme="dark"] .modal-quote {
+  color: #dcd3ff !important;
+}
+
+/* Футер */
+[data-theme="dark"] .footer {
+  background: #0d0d14 !important;
+  color: #e4e4e4 !important;
+}
+
+/* Кнопка темы */
+.theme-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 9999;
+  padding: 10px 18px;
+  font-size: 16px;
+  color: white;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: all 0.3s;
+}
+
+[data-theme="dark"] .theme-btn {
+  background: linear-gradient(135deg, #6e59ff 0%, #8a3ec5 100%) !important;
+}
